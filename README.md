@@ -139,8 +139,7 @@ cd 5G-Satellite-Coexistence-C-Band
 pip install -r requirements.txt
 python run_scenarios.py
 
-This writes `results/results.json` and the figures in `results/figures/`. Use `--lang el` to produce the Greek figure
-labels used in the thesis.
+This writes `results.json` and the figures in `figures/`.
 
 
 ## Repository layout
