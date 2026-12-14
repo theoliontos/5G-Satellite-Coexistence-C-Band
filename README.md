@@ -180,4 +180,4 @@ This writes `results.json` and the figures in `figures/`.
 
 ## Citation and license
 
-If you use this code, please cite it (see `CITATION.cff`). Released under the MIT License.
+If you use this code, please cite it (see `CITATION.cff`).
