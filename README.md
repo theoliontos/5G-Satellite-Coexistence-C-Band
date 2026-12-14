@@ -144,17 +144,25 @@ This writes `results.json` and the figures in `figures/`.
 
 ## Repository layout
 
-```text
-├── src/
-│   ├── coexistence.py       # the model: antenna pattern, path loss, interference from one station
-│   └── run_scenarios.py     # runs all scenarios, writes figures and results.json
-├── results/
-│   ├── results.json         # all numeric results
-│   └── figures/             # figures 8.1–8.7
-├── tests/test_model.py      # sanity checks
+
+5G-Satellite-Coexistence-C-Band/
+│
+├── README.md
+├── .gitignore
 ├── requirements.txt
-├── LICENSE
-└── CITATION.cff
+├── coexistence.py
+├── run_scenarios.py
+├── results.json
+│
+└── figures/
+    ├── fig_8_1_in_distance.png
+    ├── fig_8_2_lnb_saturation.png
+    ├── fig_8_3_offaxis.png
+    ├── fig_8_4_aggregate.png
+    ├── fig_8_5_guardband.png
+    ├── fig_8_6_strategies.png
+    └── fig_8_7_heatmap.png
+
 ```
 
 ## Assumptions and limitations
