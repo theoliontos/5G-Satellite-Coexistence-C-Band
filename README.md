@@ -91,7 +91,9 @@ the **80th percentile**, i.e. the value exceeded 20 % of the time.
 
 <table>
 <tr>
-<td><img src="figures/fig_8_1_in_distance.png" alt="I/N versus distance"><br><sub>I/N falls with distance; co-channel never reaches the limit.</sub></td>
+<td>
+### Figure 8.1 – Interference vs Distance
+![Figure 8.1](figures/fig_8_1_in_distance.png)<br><sub>I/N falls with distance; co-channel never reaches the limit.</sub></td>
 <td><img src="figures/fig_8_2_lnb_saturation.png" alt="LNB input power"><br><sub>Power at the LNB input compared with the overload threshold.</sub></td>
 </tr>
 <tr>
