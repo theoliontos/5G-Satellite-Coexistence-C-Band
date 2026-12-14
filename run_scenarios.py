@@ -3,6 +3,9 @@
 αποτελεσμάτων + γραφημάτων. Όλα τα νούμερα προκύπτουν από υπολογισμό.
 """
 import json
+from pathlib import Path
+FIGURES_DIR = Path(__file__).resolve().parent / "figures"
+FIGURES_DIR.mkdir(exist_ok=True)
 import numpy as np
 import matplotlib
 matplotlib.use("Agg")
@@ -76,7 +79,7 @@ ax.set_ylabel("Λόγος I/N (dB)")
 ax.set_title("Σχήμα 1: Λόγος I/N συναρτήσει απόστασης")
 ax.legend(fontsize=9, loc="upper right")
 ax.set_ylim(-60, 70)
-fig.savefig("fig_8_1_in_distance.png"); plt.close(fig)
+fig.savefig(FIGURES_DIR / "fig_8_1_in_distance.png"); plt.close(fig)
 
 # --- Figure 8.2: LNB input power vs distance ---
 fig, ax = plt.subplots(figsize=(7.2, 4.4))
@@ -87,7 +90,7 @@ ax.set_xlabel("Απόσταση (km)")
 ax.set_ylabel("Ισχύς στην είσοδο του LNB (dBm)")
 ax.set_title("Σχήμα 2: Ισχύς εισόδου LNB και κατώφλι κορεσμού")
 ax.legend(fontsize=9)
-fig.savefig("fig_8_2_lnb_saturation.png"); plt.close(fig)
+fig.savefig(FIGURES_DIR / "fig_8_2_lnb_saturation.png"); plt.close(fig)
 
 # ---------------------------------------------------------------------------
 # 8.3  Επίδραση εκτός άξονα γωνίας (κατευθυντικότητα κεραίας FSS)
@@ -120,7 +123,7 @@ ax2.axhline(p.in_criterion_db, color="k", ls=":", lw=1.2)
 ax2.set_ylabel("I/N στα 10 km (dB)", color="#C0392B")
 ax2.tick_params(axis="y", labelcolor="#C0392B")
 ax1.set_title("Σχήμα 3: Κέρδος FSS (S.465) και I/N ως προς την εκτός άξονα γωνία")
-fig.savefig("fig_8_3_offaxis.png"); plt.close(fig)
+fig.savefig(FIGURES_DIR / "fig_8_3_offaxis.png"); plt.close(fig)
 
 # ---------------------------------------------------------------------------
 # 8.4  Aggregate παρεμβολή από πολλούς σταθμούς βάσης (Monte Carlo)
@@ -176,7 +179,7 @@ ax.set_xlabel("Πλήθος ενεργών σταθμών βάσης εντός 
 ax.set_ylabel("Αθροιστικό I/N (dB)")
 ax.set_title("Σχήμα 4: Αθροιστική παρεμβολή συναρτήσει πυκνότητας δικτύου")
 ax.legend(fontsize=9)
-fig.savefig("fig_8_4_aggregate.png"); plt.close(fig)
+fig.savefig(FIGURES_DIR / "fig_8_4_aggregate.png"); plt.close(fig)
 
 # ---------------------------------------------------------------------------
 # 8.5  Επίδραση guard band + φίλτρου (adjacent-band, μείωση OOB)
@@ -214,7 +217,7 @@ ax.set_xlabel("Φασματικός διαχωρισμός / guard band (MHz)")
 ax.set_ylabel("I/N στα 5 km (dB)")
 ax.set_title("Σχήμα 5: Επίδραση guard band και φίλτρου στην παρεμβολή")
 ax.legend(fontsize=9)
-fig.savefig("fig_8_5_guardband.png"); plt.close(fig)
+fig.savefig(FIGURES_DIR / "fig_8_5_guardband.png"); plt.close(fig)
 
 # ---------------------------------------------------------------------------
 # 8.6  Σύγκριση στρατηγικών mitigation (bar chart) - ελάχιστη απόσταση προστασίας
@@ -256,7 +259,7 @@ ax.set_title("Σχήμα 6: Σύγκριση στρατηγικών μετρια
 for b, v in zip(bars, vals):
     ax.text(v+0.1, b.get_y()+b.get_height()/2, f"{v:.1f}", va="center", fontsize=9)
 ax.invert_yaxis()
-fig.savefig("fig_8_6_strategies.png"); plt.close(fig)
+fig.savefig(FIGURES_DIR / "fig_8_6_strategies.png"); plt.close(fig)
 
 # ---------------------------------------------------------------------------
 # 8.7  Heatmap ασφαλών περιοχών (απόσταση x γωνία ανύψωσης)
@@ -282,7 +285,7 @@ ax.set_xlabel("Απόσταση BS–FSS (km)")
 ax.set_ylabel("Γωνία ανύψωσης FSS (μοίρες)")
 ax.set_title("Σχήμα 7: Χάρτης ασφαλών περιοχών λειτουργίας (I/N)")
 fig.colorbar(im, ax=ax, label="I/N (dB)")
-fig.savefig("fig_8_7_heatmap.png"); plt.close(fig)
+fig.savefig(FIGURES_DIR / "fig_8_7_heatmap.png"); plt.close(fig)
 
 # ---------------------------------------------------------------------------
 # Αποθήκευση όλων των αριθμητικών αποτελεσμάτων
