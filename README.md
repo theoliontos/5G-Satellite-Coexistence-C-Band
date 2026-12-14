@@ -13,6 +13,19 @@ It accompanies a diploma thesis at the National Technical University of Athens (
   <br><sub>Green = safe, red = interference too high. The dashed line is the limit (I/N = −10 dB).</sub>
 </p>
 
+## Academic Context
+
+This project is based on my diploma thesis at the
+National Technical University of Athens (NTUA),
+School of Electrical and Computer Engineering.
+
+**Thesis title:** Mobile and Satellite Services of
+the Next Generation: Spectrum Coordination,
+Interference Analysis and Mitigation Techniques.
+
+The project implements Python-based simulations
+to investigate 5G–satellite coexistence in the C-band.
+
 ## The problem in plain words
 
 Satellite dishes in the C-band listen to very weak signals around 3.4–4.2 GHz. 5G networks now use 3.4–3.8 GHz as well.
@@ -146,8 +159,6 @@ Run the simulation:
 The simulation generates numerical results in `results.json` and visualization figures.
 
 
-## Repository layout
-
 
 ## Repository Layout
 
@@ -182,6 +193,3 @@ The simulation generates numerical results in `results.json` and visualization f
 - The Monte Carlo part uses a fixed random seed (42) and 1500 trials per station count. Small differences can appear
   between NumPy versions.
 
-## Citation and license
-
-If you use this code, please cite it (see `CITATION.cff`).
