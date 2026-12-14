@@ -134,11 +134,10 @@ Path loss is free-space loss plus an optional constant clutter loss. The dish ga
 ## Quick start
 
 ```bash
-git clone https://github.com/theoliontos/5g-fss-cband-coexistence.git
+git clone https://github.com/theoliontos/5G-Satellite-Coexistence-C-Band.git
 cd 5G-Satellite-Coexistence-C-Band
 pip install -r requirements.txt
 python run_scenarios.py
-```
 
 This writes `results/results.json` and the figures in `results/figures/`. Use `--lang el` to produce the Greek figure
 labels used in the thesis.
