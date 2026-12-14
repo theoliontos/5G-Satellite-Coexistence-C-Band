@@ -1,0 +1,62 @@
+{
+  "8.2_min_distance": {
+    "d_min_IN_cofreq_km": Infinity,
+    "d_min_IN_adjacent_km": 6.37,
+    "d_sat_LNB_mainbeam_km": 6.22,
+    "d_sat_LNB_sidelobe_km": 2.51,
+    "IN_criterion_db": -10.0,
+    "lnb_sat_dbm": -60.0
+  },
+  "8.3_offaxis": {
+    "g_fss_max_dbi": 37.3,
+    "g_fss_at_15deg_dbi": 2.6,
+    "IN_at_2deg_db": 64.2,
+    "IN_at_15deg_db": 29.7,
+    "IN_at_40deg_db": 18.9
+  },
+  "8.4_aggregate": {
+    "1": {
+      "mean_IN_db": -13.71,
+      "p80_IN_db": -6.0,
+      "p95_IN_db": 2.41
+    },
+    "3": {
+      "mean_IN_db": -4.86,
+      "p80_IN_db": 1.07,
+      "p95_IN_db": 6.51
+    },
+    "5": {
+      "mean_IN_db": -1.13,
+      "p80_IN_db": 3.71,
+      "p95_IN_db": 8.96
+    },
+    "10": {
+      "mean_IN_db": 3.18,
+      "p80_IN_db": 6.93,
+      "p95_IN_db": 11.5
+    },
+    "20": {
+      "mean_IN_db": 7.29,
+      "p80_IN_db": 10.46,
+      "p95_IN_db": 14.86
+    },
+    "50": {
+      "mean_IN_db": 12.11,
+      "p80_IN_db": 14.23,
+      "p95_IN_db": 17.6
+    }
+  },
+  "8.5_guardband": {
+    "IN_base_db": -5.0,
+    "guard_for_IN_mhz": 23.1,
+    "guard_for_sat_mhz": 0.0
+  },
+  "8.6_strategies_km": {
+    "Καμία τεχνική": 22.55,
+    "Beamforming (−8 dB)": 5.01,
+    "Downtilt+null (−15 dB)": 2.28,
+    "Φίλτρο 30 dB": 0.71,
+    "Clutter 20 dB": 2.28,
+    "Συνδυασμός": 0.2
+  }
+}
