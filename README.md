@@ -131,37 +131,41 @@ Path loss is free-space loss plus an optional constant clutter loss. The dish ga
 | LNB overload threshold | −60 dBm (taken from the literature, Lagunas et al., 2020) |
 | Protection criterion | I/N ≤ −10 dB for 20 % of the time (ITU-R SF.1486, S.1432) |
 
-## Quick start
+## Quick Start
 
-```bash
-git clone https://github.com/theoliontos/5G-Satellite-Coexistence-C-Band.git
-cd 5G-Satellite-Coexistence-C-Band
-pip install -r requirements.txt
-python run_scenarios.py
+Clone the repository and install the required dependencies:
 
-This writes `results.json` and the figures in `figures/`.
+    git clone https://github.com/theoliontos/5G-Satellite-Coexistence-C-Band.git
+    cd 5G-Satellite-Coexistence-C-Band
+    pip install -r requirements.txt
+
+Run the simulation:
+
+    python run_scenarios.py
+
+The simulation generates numerical results in `results.json` and visualization figures.
 
 
 ## Repository layout
 
 
-5G-Satellite-Coexistence-C-Band/
-│
-├── README.md
-├── .gitignore
-├── requirements.txt
-├── coexistence.py
-├── run_scenarios.py
-├── results.json
-│
-└── figures/
-    ├── fig_8_1_in_distance.png
-    ├── fig_8_2_lnb_saturation.png
-    ├── fig_8_3_offaxis.png
-    ├── fig_8_4_aggregate.png
-    ├── fig_8_5_guardband.png
-    ├── fig_8_6_strategies.png
-    └── fig_8_7_heatmap.png
+## Repository Layout
+
+    5G-Satellite-Coexistence-C-Band/
+    ├── README.md
+    ├── .gitignore
+    ├── requirements.txt
+    ├── coexistence.py
+    ├── run_scenarios.py
+    ├── results.json
+    └── figures/
+        ├── fig_8_1_in_distance.png
+        ├── fig_8_2_lnb_saturation.png
+        ├── fig_8_3_offaxis.png
+        ├── fig_8_4_aggregate.png
+        ├── fig_8_5_guardband.png
+        ├── fig_8_6_strategies.png
+        └── fig_8_7_heatmap.png
 
 ```
 
