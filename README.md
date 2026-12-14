@@ -134,8 +134,8 @@ Path loss is free-space loss plus an optional constant clutter loss. The dish ga
 ## Quick start
 
 ```bash
-git clone https://github.com/<username>/5g-fss-cband-coexistence.git
-cd 5g-fss-cband-coexistence
+git clone https://github.com/theoliontos/5g-fss-cband-coexistence.git
+cd 5G-Satellite-Coexistence-C-Band
 pip install -r requirements.txt
 python run_scenarios.py
 ```
