@@ -9,7 +9,7 @@ disturb it**, in the 3.4–3.8 GHz band, and **how much different countermeasure
 It accompanies a diploma thesis at the National Technical University of Athens (NTUA).
 
 <p align="center">
-  <img src="results/figures/fig_8_7_heatmap.png" width="640" alt="Map of safe distances and elevation angles">
+  <img src="figures/fig_8_7_heatmap.png" width="640" alt="Map of safe distances and elevation angles">
   <br><sub>Green = safe, red = interference too high. The dashed line is the limit (I/N = −10 dB).</sub>
 </p>
 
@@ -91,16 +91,16 @@ the **80th percentile**, i.e. the value exceeded 20 % of the time.
 
 <table>
 <tr>
-<td><img src="results/figures/fig_8_1_in_distance.png" alt="I/N versus distance"><br><sub>I/N falls with distance; co-channel never reaches the limit.</sub></td>
-<td><img src="results/figures/fig_8_2_lnb_saturation.png" alt="LNB input power"><br><sub>Power at the LNB input compared with the overload threshold.</sub></td>
+<td><img src="figures/fig_8_1_in_distance.png" alt="I/N versus distance"><br><sub>I/N falls with distance; co-channel never reaches the limit.</sub></td>
+<td><img src="figures/fig_8_2_lnb_saturation.png" alt="LNB input power"><br><sub>Power at the LNB input compared with the overload threshold.</sub></td>
 </tr>
 <tr>
-<td><img src="results/figures/fig_8_3_offaxis.png" alt="Off-axis angle"><br><sub>The dish rejects signals coming from directions away from its axis.</sub></td>
-<td><img src="results/figures/fig_8_4_aggregate.png" alt="Aggregate interference"><br><sub>Interference grows with the number of base stations.</sub></td>
+<td><img src="figures/fig_8_3_offaxis.png" alt="Off-axis angle"><br><sub>The dish rejects signals coming from directions away from its axis.</sub></td>
+<td><img src="figures/fig_8_4_aggregate.png" alt="Aggregate interference"><br><sub>Interference grows with the number of base stations.</sub></td>
 </tr>
 <tr>
-<td><img src="results/figures/fig_8_5_guardband.png" alt="Guard band and filter"><br><sub>A filter and a frequency gap between 5G and the dish reduce interference.</sub></td>
-<td><img src="results/figures/fig_8_6_strategies.png" alt="Mitigation strategies"><br><sub>Minimum protection distance for each countermeasure.</sub></td>
+<td><img src="figures/fig_8_5_guardband.png" alt="Guard band and filter"><br><sub>A filter and a frequency gap between 5G and the dish reduce interference.</sub></td>
+<td><img src="figures/fig_8_6_strategies.png" alt="Mitigation strategies"><br><sub>Minimum protection distance for each countermeasure.</sub></td>
 </tr>
 </table>
 
@@ -137,7 +137,7 @@ Path loss is free-space loss plus an optional constant clutter loss. The dish ga
 git clone https://github.com/<username>/5g-fss-cband-coexistence.git
 cd 5g-fss-cband-coexistence
 pip install -r requirements.txt
-python src/run_scenarios.py
+python run_scenarios.py
 ```
 
 This writes `results/results.json` and the figures in `results/figures/`. Use `--lang el` to produce the Greek figure
